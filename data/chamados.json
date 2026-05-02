@@ -1,0 +1,26 @@
+[
+    {
+        "id": 1,
+        "titulo": "computador nao liga",
+        "descricao": "O computador do setor financeiro não está ligando. Ao pressionar o botão, não há resposta. Já foi testado o cabo de energia.",
+        "prioridade": "Média",
+        "status": "Aberto",
+        "data": "01/05/2026 20:08"
+    },
+    {
+        "id": 2,
+        "titulo": "Sem acesso a internet",
+        "descricao": "Usuário relata que está sem acesso à internet desde a manhã. Outros dispositivos da rede estão funcionando normalmente.",
+        "prioridade": "Alta",
+        "status": "Aberto",
+        "data": "01/05/2026 20:09"
+    },
+    {
+        "id": 3,
+        "titulo": "Impressora não imprime",
+        "descricao": "Impressora conectada via rede não está respondendo aos comandos de impressão.",
+        "prioridade": "Média",
+        "status": "Aberto",
+        "data": "01/05/2026 20:10"
+    }
+]
